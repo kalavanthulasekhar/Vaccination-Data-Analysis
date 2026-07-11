@@ -1,0 +1,173 @@
+// ============================================
+// GLOBAL VACCINATION ANALYTICS
+// POWER BI MEASURES
+// ============================================
+
+/*------------------------------------------
+GENERAL KPIs
+-------------------------------------------*/
+
+Total Countries =
+DISTINCTCOUNT(FactCoverage[name])
+
+Total Vaccines =
+DISTINCTCOUNT(FactCoverage[antigen])
+
+Total Diseases =
+DISTINCTCOUNT(FactReportedCases[disease_description])
+
+WHO Regions =
+DISTINCTCOUNT(FactVaccineIntroduction[who_region])
+
+Years Covered =
+DISTINCTCOUNT(FactCoverage[year])
+
+
+/*------------------------------------------
+VACCINATION KPIs
+-------------------------------------------*/
+
+Average Coverage =
+AVERAGE(FactCoverage[coverage])
+
+Maximum Coverage =
+MAX(FactCoverage[coverage])
+
+Minimum Coverage =
+MIN(FactCoverage[coverage])
+
+Median Coverage =
+MEDIAN(FactCoverage[coverage])
+
+Coverage Records =
+COUNTROWS(FactCoverage)
+
+
+/*------------------------------------------
+DOSE KPIs
+-------------------------------------------*/
+
+Total Doses =
+SUM(FactCoverage[doses])
+
+Average Doses =
+AVERAGE(FactCoverage[doses])
+
+Total Target Population =
+SUM(FactCoverage[target_number])
+
+
+/*------------------------------------------
+DISEASE KPIs
+-------------------------------------------*/
+
+Total Cases =
+SUM(FactReportedCases[cases])
+
+Average Cases =
+AVERAGE(FactReportedCases[cases])
+
+Maximum Cases =
+MAX(FactReportedCases[cases])
+
+
+/*------------------------------------------
+INCIDENCE KPIs
+-------------------------------------------*/
+
+Average Incidence =
+AVERAGE(FactIncidence[incidence_rate])
+
+Maximum Incidence =
+MAX(FactIncidence[incidence_rate])
+
+Minimum Incidence =
+MIN(FactIncidence[incidence_rate])
+
+
+/*------------------------------------------
+INTRODUCTION KPIs
+-------------------------------------------*/
+
+Vaccines Introduced =
+CALCULATE(
+
+COUNTROWS(FactVaccineIntroduction),
+
+FactVaccineIntroduction[intro]="Yes"
+
+)
+
+
+/*------------------------------------------
+SCHEDULE KPIs
+-------------------------------------------*/
+
+Schedule Records =
+COUNTROWS(FactVaccinationSchedule)
+
+Target Populations =
+DISTINCTCOUNT(
+FactVaccinationSchedule[targetpop_description]
+)
+
+
+/*------------------------------------------
+RISK KPIs
+-------------------------------------------*/
+
+Critical Countries =
+CALCULATE(
+
+COUNTROWS(FactResourceAllocation),
+
+FactResourceAllocation[Priority]="Critical"
+
+)
+
+High Risk Countries =
+CALCULATE(
+
+COUNTROWS(FactResourceAllocation),
+
+FactResourceAllocation[Priority]="High"
+
+)
+
+Medium Risk Countries =
+CALCULATE(
+
+COUNTROWS(FactResourceAllocation),
+
+FactResourceAllocation[Priority]="Medium"
+
+)
+
+Low Risk Countries =
+CALCULATE(
+
+COUNTROWS(FactResourceAllocation),
+
+FactResourceAllocation[Priority]="Low"
+
+)
+
+
+/*------------------------------------------
+PERFORMANCE KPIs
+-------------------------------------------*/
+
+Average Risk Score =
+AVERAGE(
+FactResourceAllocation[risk_score]
+)
+
+Highest Risk Score =
+MAX(
+FactResourceAllocation[risk_score]
+)
+
+Lowest Risk Score =
+MIN(
+FactResourceAllocation[risk_score]
+)

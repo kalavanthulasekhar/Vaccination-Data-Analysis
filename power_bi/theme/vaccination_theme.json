@@ -1,0 +1,103 @@
+{
+  "name": "Global Vaccination Analytics",
+  "dataColors": [
+    "#1565C0",
+    "#43A047",
+    "#FB8C00",
+    "#E53935",
+    "#8E24AA",
+    "#00897B",
+    "#3949AB",
+    "#F4511E",
+    "#6D4C41",
+    "#546E7A"
+  ],
+
+  "background": "#F7F9FC",
+  "foreground": "#263238",
+  "tableAccent": "#1565C0",
+
+  "visualStyles": {
+
+    "*": {
+
+      "*": {
+
+        "title": [
+          {
+            "show": true,
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 16,
+            "color": {
+              "solid": {
+                "color": "#003366"
+              }
+            }
+          }
+        ],
+
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+
+        "border": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+
+    "card": {
+
+      "*": {
+
+        "labels": [
+          {
+            "fontSize": 28,
+            "color": {
+              "solid": {
+                "color": "#1565C0"
+              }
+            }
+          }
+        ],
+
+        "categoryLabels": [
+          {
+            "fontSize": 12,
+            "color": {
+              "solid": {
+                "color": "#546E7A"
+              }
+            }
+          }
+        ]
+      }
+    },
+
+    "tableEx": {
+
+      "*": {
+
+        "grid": [
+          {
+            "outlineColor": {
+              "solid": {
+                "color": "#E0E0E0"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

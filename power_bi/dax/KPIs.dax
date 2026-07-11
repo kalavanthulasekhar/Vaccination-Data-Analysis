@@ -1,0 +1,260 @@
+// =========================================================
+// GLOBAL VACCINATION ANALYTICS
+// BUSINESS KPIs
+// =========================================================
+
+
+//---------------------------------------------------------
+// COVERAGE PERFORMANCE
+//---------------------------------------------------------
+
+Coverage Achievement % =
+DIVIDE(
+    [Average Coverage],
+    100,
+    0
+)
+
+Coverage Gap % =
+100 - [Average Coverage]
+
+Coverage Target =
+95
+
+Coverage Achievement Status =
+IF(
+    [Average Coverage] >= 95,
+    "Target Achieved",
+    "Below Target"
+)
+
+
+//---------------------------------------------------------
+// COUNTRY PERFORMANCE
+//---------------------------------------------------------
+
+High Coverage Countries =
+CALCULATE(
+    DISTINCTCOUNT(FactCoverage[name]),
+    FactCoverage[coverage] >= 90
+)
+
+Low Coverage Countries =
+CALCULATE(
+    DISTINCTCOUNT(FactCoverage[name]),
+    FactCoverage[coverage] < 70
+)
+
+High Coverage % =
+DIVIDE(
+    [High Coverage Countries],
+    [Total Countries],
+    0
+)
+
+Low Coverage % =
+DIVIDE(
+    [Low Coverage Countries],
+    [Total Countries],
+    0
+)
+
+
+//---------------------------------------------------------
+// DISEASE BURDEN
+//---------------------------------------------------------
+
+Average Disease Burden =
+DIVIDE(
+    [Total Cases],
+    [Total Countries],
+    0
+)
+
+Disease Burden Level =
+SWITCH(
+    TRUE(),
+
+    [Average Disease Burden] > 100000,
+    "Very High",
+
+    [Average Disease Burden] > 50000,
+    "High",
+
+    [Average Disease Burden] > 10000,
+    "Medium",
+
+    "Low"
+)
+
+
+//---------------------------------------------------------
+// VACCINATION EFFECTIVENESS
+//---------------------------------------------------------
+
+Vaccination Effectiveness =
+100 -
+DIVIDE(
+    [Average Incidence],
+    100,
+    0
+)
+
+Health Protection Score =
+([Average Coverage] * 0.70)
++
+(
+    (100-[Average Incidence])
+    *0.30
+)
+
+
+//---------------------------------------------------------
+// RESOURCE ALLOCATION
+//---------------------------------------------------------
+
+Critical Country % =
+DIVIDE(
+    [Critical Countries],
+    [Total Countries],
+    0
+)
+
+High Risk % =
+DIVIDE(
+    [High Risk Countries],
+    [Total Countries],
+    0
+)
+
+Resource Allocation Index =
+AVERAGE(
+FactResourceAllocation[risk_score]
+)
+
+
+//---------------------------------------------------------
+// VACCINE INTRODUCTION
+//---------------------------------------------------------
+
+Introduction Rate =
+DIVIDE(
+    [Vaccines Introduced],
+    [Total Countries],
+    0
+)
+
+
+//---------------------------------------------------------
+// COVERAGE CLASSIFICATION
+//---------------------------------------------------------
+
+Coverage Rating =
+SWITCH(
+
+TRUE(),
+
+[Average Coverage]>=95,
+"Excellent",
+
+[Average Coverage]>=90,
+"Very Good",
+
+[Average Coverage]>=80,
+"Good",
+
+[Average Coverage]>=70,
+"Average",
+
+"Needs Improvement"
+
+)
+
+
+//---------------------------------------------------------
+// GLOBAL HEALTH SCORE
+//---------------------------------------------------------
+
+Global Health Score =
+(
+    [Average Coverage] * 0.50
+)
++
+(
+    (100-[Average Incidence])
+    *0.25
+)
++
+(
+    (100-[Critical Country %]*100)
+    *0.25
+)
+
+
+//---------------------------------------------------------
+// DASHBOARD COLORS
+//---------------------------------------------------------
+
+Coverage Color =
+SWITCH(
+
+TRUE(),
+
+[Average Coverage]>=95,
+"#2E7D32",
+
+[Average Coverage]>=90,
+"#43A047",
+
+[Average Coverage]>=80,
+"#F9A825",
+
+"#D32F2F"
+
+)
+
+Risk Color =
+SWITCH(
+
+TRUE(),
+
+[Critical Countries]>20,
+"#D32F2F",
+
+[Critical Countries]>10,
+"#FB8C00",
+
+"#43A047"
+
+)
+
+
+//---------------------------------------------------------
+// EXECUTIVE STATUS
+//---------------------------------------------------------
+
+Executive Status =
+IF(
+
+[Global Health Score]>=90,
+
+"Excellent",
+
+IF(
+
+[Global Health Score]>=75,
+
+"Good",
+
+IF(
+
+[Global Health Score]>=60,
+
+"Moderate",
+
+"Critical"
+
+)
+
+)
+)

@@ -1,0 +1,71 @@
+VaccineCode,Vaccine
+BCG,BCG
+DIPHCV4,"Diphtheria-containing vaccine, 4th dose (1st booster)"
+DIPHCV5,"Diphtheria-containing vaccine, 5th dose (2nd booster)"
+DIPHCV6,"Diphtheria-containing vaccine, 6th dose (3rd booster)"
+DTPCV1,"DTP-containing vaccine, 1st dose"
+DTPCV3,"DTP-containing vaccine, 3rd dose"
+FLU_ALL,Influenza all persons above >6 months (universal recommendation)
+FLU_CHILD1,Influenza child age group 1
+FLU_CHILD2,Influenza child age group 2
+FLU_CHRONIC_ADULT,Influenza chronic adult
+FLU_CHRONIC_PED,Influenza chronic pediatric
+FLU_ELDERLY,Influenza older persons
+FLU_HCW,Influenza health care workers
+FLU_OTHER,Influenza other
+FLU_PW,Influenza pregnant women
+FLU_RESIDENT,Influenza residents living in long term care facilities
+HEPB_BD,"HepB, birth dose (given within 24 hours of birth)"
+HEPB_BDALL,"HepB, birth dose total (including those given within and after 24 hours of birth)"
+HEPB3,"HepB, 3rd dose"
+HIB3,"Hib, 3rd dose"
+HPV_FEM,"HPV Female, final dose"
+HPV_MALE,"HPV Male, final dose"
+IPV1,"Inactivated polio-containing vaccine, 1st dose"
+IPV1_FRAC,"Fractional inactivated polio-containing vaccine, 1st dose"
+IPV2,"Inactivated polio-containing vaccine, 2nd dose"
+IPV2_FRAC,"Fractional inactivated polio-containing vaccine, 2nd dose"
+MCV1,"Measles-containing vaccine, 1st dose"
+MCV2,"Measles-containing vaccine, 2nd dose"
+MENACYW_C,"Meningococcal ACYW conjugate vaccine, last dose"
+MENB_C,"Meningococcal B vaccine, last dose"
+PAB,Protection at birth (PAB) against neonatal tetanus
+PCV1,"Pneumococcal conjugate vaccine, 1st dose"
+PCV2,"Pneumococcal conjugate vaccine, 2nd dose"
+PCV3,"Pneumococcal conjugate vaccine, final dose"
+PERCV_PW,"Pertussis-containing vaccine, pregnant women"
+PERCV4,"Pertussis-containing vaccine, 4th dose (1st booster)"
+POL3,"Polio, 3rd dose"
+RCV1,"Rubella-containing vaccine, 1st dose"
+ROTA1,"Rotavirus, 1st dose"
+ROTAC,"Rotavirus, last dose"
+TT2PLUS,"Tetanus toxoid-containing vaccine, 2nd and subsequent doses"
+TTCV4,"Tetanus-containing vaccine, 4th dose (1st booster)"
+TTCV5,"Tetanus-containing vaccine, 5th dose (2nd booster)"
+TTCV6,"Tetanus-containing vaccine, 6th dose (3rd booster)"
+TYPHOID_CONJ,Typhoid conjugate vaccine
+VAD1,"Vitamin A, 1st dose"
+YFV,Yellow fever vaccine
+FLU_CHRONIC_ALL,Influenza chronic children and adults
+FLU_HAJ,Influenza travellers (incl. Hajj pilgrimage)
+MEN_ACYW_CONJ,Meningococcal ACYW conjugate vaccine
+MEN_B,Meningococcal B vaccine
+MEN_A_CONJ,Meningococcal A conjugate vaccine
+JAPENC,Japanese encephalitis
+TYPHOID,Typhoid
+15HPV1_F,"HPV Vaccination coverage by age 15, first dose, females"
+15HPV1_M,"HPV Vaccination coverage by age 15, first dose, males"
+15HPVC_F,"HPV Vaccination coverage by age 15, last dose, females"
+15HPVC_M,"HPV Vaccination coverage by age 15, last dose, males"
+MALARIA1,"Malaria vaccine, 1st dose"
+MALARIA3,"Malaria vaccine, 3rd dose"
+MALARIA4,"Malaria vaccine, 4th dose"
+PRHPV1_F,"HPV Vaccination program coverage, first dose, females"
+PRHPV1_M,"HPV Vaccination program coverage, first dose, males"
+PRHPVC_F,"HPV Vaccination program coverage, last dose, females"
+PRHPVC_M,"HPV Vaccination program coverage, last dose, males"
+JAPENC_1,"Japanese encephalitis vaccine, 1st dose"
+JAPENC_C,"Japanese encephalitis vaccine, last dose"
+MENA_C,"Meningococcal A conjugate vaccine, last dose"
+MCV2X2,Measles-containing vaccine 2nd dose by 2 years of age
+,

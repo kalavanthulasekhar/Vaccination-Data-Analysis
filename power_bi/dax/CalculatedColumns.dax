@@ -1,0 +1,181 @@
+// ======================================================
+// GLOBAL VACCINATION ANALYTICS
+// CALCULATED COLUMNS
+// ======================================================
+
+/*=======================================================
+FACT COVERAGE
+=======================================================*/
+
+// Coverage Performance Category
+Coverage Category =
+SWITCH(
+    TRUE(),
+    FactCoverage[coverage] >= 95, "Excellent",
+    FactCoverage[coverage] >= 90, "Very Good",
+    FactCoverage[coverage] >= 80, "Good",
+    FactCoverage[coverage] >= 70, "Average",
+    "Needs Improvement"
+)
+
+// Coverage Status
+Coverage Status =
+IF(
+    FactCoverage[coverage] >= 95,
+    "Target Achieved",
+    "Target Not Achieved"
+)
+
+// Decade
+Decade =
+INT(FactCoverage[year] / 10) * 10
+
+// Coverage Group
+Coverage Group =
+SWITCH(
+    TRUE(),
+    FactCoverage[coverage] >= 90, "90-100%",
+    FactCoverage[coverage] >= 80, "80-89%",
+    FactCoverage[coverage] >= 70, "70-79%",
+    FactCoverage[coverage] >= 60, "60-69%",
+    "<60%"
+)
+
+// Target Population Difference
+Coverage Difference =
+FactCoverage[target_number] - FactCoverage[doses]
+
+
+/*=======================================================
+FACT INCIDENCE
+=======================================================*/
+
+// Incidence Level
+Incidence Level =
+SWITCH(
+    TRUE(),
+    FactIncidence[incidence_rate] >= 100, "Very High",
+    FactIncidence[incidence_rate] >= 50, "High",
+    FactIncidence[incidence_rate] >= 20, "Medium",
+    "Low"
+)
+
+
+/*=======================================================
+FACT REPORTED CASES
+=======================================================*/
+
+// Case Severity
+Case Severity =
+SWITCH(
+    TRUE(),
+    FactReportedCases[cases] >= 100000, "Critical",
+    FactReportedCases[cases] >= 50000, "High",
+    FactReportedCases[cases] >= 10000, "Medium",
+    "Low"
+)
+
+
+/*=======================================================
+FACT VACCINE INTRODUCTION
+=======================================================*/
+
+// Introduction Status
+Introduction Status =
+IF(
+    FactVaccineIntroduction[intro] = "Yes",
+    "Introduced",
+    "Not Introduced"
+)
+
+
+/*=======================================================
+FACT RESOURCE ALLOCATION
+=======================================================*/
+
+// Resource Category
+Resource Category =
+SWITCH(
+    TRUE(),
+    FactResourceAllocation[risk_score] >= 80, "Critical",
+    FactResourceAllocation[risk_score] >= 60, "High",
+    FactResourceAllocation[risk_score] >= 40, "Medium",
+    "Low"
+)
+
+// Resource Color
+Risk Color =
+SWITCH(
+    TRUE(),
+    FactResourceAllocation[risk_score] >= 80, "#E53935",
+    FactResourceAllocation[risk_score] >= 60, "#FB8C00",
+    FactResourceAllocation[risk_score] >= 40, "#FDD835",
+    "#43A047"
+)
+
+
+/*=======================================================
+FACT VACCINATION SCHEDULE
+=======================================================*/
+
+// Age Category
+Age Category =
+SWITCH(
+    TRUE(),
+    CONTAINSSTRING(LOWER(FactVaccinationSchedule[age_description]), "birth"), "Birth",
+    CONTAINSSTRING(LOWER(FactVaccinationSchedule[age_description]), "month"), "Infant",
+    CONTAINSSTRING(LOWER(FactVaccinationSchedule[age_description]), "year"), "Child",
+    "Other"
+)
+
+// Population Group
+Population Group =
+SWITCH(
+    TRUE(),
+    CONTAINSSTRING(
+        LOWER(FactVaccinationSchedule[targetpop_description]),
+        "child"
+    ), "Children",
+
+    CONTAINSSTRING(
+        LOWER(FactVaccinationSchedule[targetpop_description]),
+        "preg"
+    ), "Pregnant Women",
+
+    CONTAINSSTRING(
+        LOWER(FactVaccinationSchedule[targetpop_description]),
+        "adult"
+    ), "Adults",
+
+    "Other"
+)
+
+
+/*=======================================================
+DIM DATE
+=======================================================*/
+
+// Quarter
+Quarter =
+"Q" & ROUNDUP(MONTH(DimDate[Date]) / 3, 0)
+
+// Month Number
+Month Number =
+MONTH(DimDate[Date])
+
+// Month Name
+Month =
+FORMAT(DimDate[Date], "MMMM")
+
+// Year-Month
+Year Month =
+FORMAT(DimDate[Date], "YYYY-MM")
+
+
+/*=======================================================
+DIM COUNTRY
+=======================================================*/
+
+// Country Initial
+Country Initial =
+LEFT(DimCountry[Country],1)

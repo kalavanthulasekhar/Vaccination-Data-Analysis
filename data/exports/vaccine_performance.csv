@@ -1,0 +1,71 @@
+antigen_description,Avg_Coverage,Records
+,,1
+BCG,84.15,24289
+"DTP-containing vaccine, 1st dose",89.73,19760
+"DTP-containing vaccine, 3rd dose",80.51,26015
+"Diphtheria-containing vaccine, 4th dose (1st booster)",83.68,2456
+"Diphtheria-containing vaccine, 5th dose (2nd booster)",80.56,2452
+"Diphtheria-containing vaccine, 6th dose (3rd booster)",77.07,2451
+"Fractional inactivated polio-containing vaccine, 1st dose",72.01,2448
+"Fractional inactivated polio-containing vaccine, 2nd dose",65.59,2446
+"HPV Female, final dose",62.19,2601
+"HPV Male, final dose",47.29,2448
+"HPV Vaccination coverage by age 15, first dose, females",46.06,3163
+"HPV Vaccination coverage by age 15, first dose, males",16.07,3163
+"HPV Vaccination coverage by age 15, last dose, females",38.7,3163
+"HPV Vaccination coverage by age 15, last dose, males",12.82,3163
+"HPV Vaccination program coverage, first dose, females",47.09,3163
+"HPV Vaccination program coverage, first dose, males",23.35,3163
+"HPV Vaccination program coverage, last dose, females",38.22,3163
+"HPV Vaccination program coverage, last dose, males",17.87,3163
+"HepB, 3rd dose",82.26,22249
+"HepB, birth dose (given within 24 hours of birth)",76.28,14982
+"HepB, birth dose total (including those given within and after 24 hours of birth)",81.63,3305
+"Hib, 3rd dose",82.97,20845
+"Inactivated polio-containing vaccine, 1st dose",85.04,6114
+"Inactivated polio-containing vaccine, 2nd dose",74.73,1432
+Influenza all persons above >6 months (universal recommendation),26.92,1229
+Influenza child age group 1,48.17,1230
+Influenza child age group 2,49.31,1230
+Influenza chronic adult,69.23,1229
+Influenza chronic children and adults,66.14,1022
+Influenza chronic pediatric,70.29,1230
+Influenza health care workers,55.58,1229
+Influenza older persons,44.31,1234
+Influenza other,72.78,742
+Influenza pregnant women,37.44,1229
+Influenza residents living in long term care facilities,68.94,1229
+Influenza travellers (incl. Hajj pilgrimage),1817.28,1022
+Japanese encephalitis,51.36,6477
+"Japanese encephalitis vaccine, 1st dose",82.19,229
+"Japanese encephalitis vaccine, last dose",81.41,211
+"Malaria vaccine, 1st dose",74.55,158
+"Malaria vaccine, 3rd dose",57.44,158
+"Malaria vaccine, 4th dose",45.29,158
+Measles-containing vaccine 2nd dose by 2 years of age,25.61,621
+"Measles-containing vaccine, 1st dose",79.45,25939
+"Measles-containing vaccine, 2nd dose",80.25,19317
+Meningococcal A conjugate vaccine,57.14,2484
+"Meningococcal A conjugate vaccine, last dose",46.22,364
+Meningococcal ACYW conjugate vaccine,84.43,362
+"Meningococcal ACYW conjugate vaccine, last dose",73.42,362
+Meningococcal B vaccine,72.07,412
+"Meningococcal B vaccine, last dose",73.63,414
+"Pertussis-containing vaccine, 4th dose (1st booster)",83.38,2452
+"Pertussis-containing vaccine, pregnant women",58.09,1234
+"Pneumococcal conjugate vaccine, 1st dose",87.77,6365
+"Pneumococcal conjugate vaccine, 2nd dose",84.98,4810
+"Pneumococcal conjugate vaccine, final dose",76.46,10020
+"Polio, 3rd dose",81.09,26005
+Protection at birth (PAB) against neonatal tetanus,68.01,9155
+"Rotavirus, 1st dose",80.87,6345
+"Rotavirus, last dose",67.77,10420
+"Rubella-containing vaccine, 1st dose",82.8,17356
+"Tetanus toxoid-containing vaccine, 2nd and subsequent doses",56.34,14684
+"Tetanus-containing vaccine, 4th dose (1st booster)",82.57,2452
+"Tetanus-containing vaccine, 5th dose (2nd booster)",78.73,2451
+"Tetanus-containing vaccine, 6th dose (3rd booster)",76.69,2452
+Typhoid,27.31,1214
+Typhoid conjugate vaccine,70.31,1234
+"Vitamin A, 1st dose",71.31,13451
+Yellow fever vaccine,58.49,14640
